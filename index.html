@@ -6,63 +6,103 @@
   <meta name="description" content="Pick where to strike, follow the cracks, and split the glass until every shard holds a single crystal.">
   <title>SHIVERGLASS · Puzzle game for iPhone</title>
   <link rel="icon" href="./assets/icon.png">
-  <link rel="stylesheet" href="./style.css?v=languages">
+  <link rel="stylesheet" href="./style.css?v=rules-20261209">
 </head>
 <body class="home">
-  <header class="site-header"><a class="brand" href="./"><img src="./assets/icon.png" width="32" height="32" alt=""> Shiverglass</a><nav aria-label="Site navigation"><a href="./support/">Support</a><a href="./privacy/">Privacy Policy</a><details class="language-picker"><summary aria-label="Language: English"><span lang="en">English</span></summary><div class="language-options"><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="./ru/" hreflang="ru" lang="ru">Русский</a><a href="./pl/" hreflang="pl" lang="pl">Polski</a><a href="./uk/" hreflang="uk" lang="uk">Українська</a><a href="./es/" hreflang="es" lang="es">Español</a><a href="./be/" hreflang="be" lang="be">Беларуская</a><a href="./it/" hreflang="it" lang="it">Italiano</a></div></details></nav></header>
+  <header class="site-header"><a class="brand" href="./"><img src="./assets/icon.png" width="32" height="32" alt=""> Shiverglass</a><nav aria-label="Site navigation"><a href="./support/">Support</a><a href="./privacy/">Privacy Policy</a><a href="#rules">Rules</a><details class="language-picker"><summary aria-label="Language: English"><span lang="en">English</span></summary><div class="language-options"><a href="./" hreflang="en" lang="en" aria-current="page">English</a><a href="./ru/" hreflang="ru" lang="ru">Русский</a><a href="./pl/" hreflang="pl" lang="pl">Polski</a><a href="./uk/" hreflang="uk" lang="uk">Українська</a><a href="./es/" hreflang="es" lang="es">Español</a><a href="./be/" hreflang="be" lang="be">Беларуская</a><a href="./it/" hreflang="it" lang="it">Italiano</a></div></details></nav></header>
   <main>
     <section class="hero" aria-labelledby="game-title">
       <div class="hero-copy">
         <p class="platform">Puzzle game for iPhone</p>
-        <h1 id="game-title">Shiver<span>glass</span></h1>
+        <h1 id="game-title">SHIVER<span>GLASS</span></h1>
         <p class="tagline">One crystal per shard.</p>
         <p class="intro">Pick where to strike, follow the cracks, and split the glass until every shard holds a single crystal.</p>
+        <ul class="game-facts"><li>100 puzzles</li><li>10 chapters</li><li>7 languages</li></ul>
         <a class="hero-link" href="#how-it-plays">How it plays</a>
       </div>
       <figure class="gameplay">
-        <img src="./assets/board-crack.jpg" width="540" height="480" alt="A glowing crack separates a blue crystal from a pink one.">
-        <figcaption>Chapter 1 · The first crack</figcaption>
+        <div class="screen-stack">
+          <img class="main-screen" src="./assets/menu.jpg" width="540" height="960" alt="The new lumberjack and crystal in the main menu." fetchpriority="high">
+          <img class="secondary-screen" src="./assets/board-plan.jpg" width="540" height="960" alt="Current game screen with the five-hammer attempt counter.">
+        </div>
+        
       </figure>
     </section>
     <section class="how" id="how-it-plays" aria-labelledby="how-title">
       <div class="section-heading">
         <h2 id="how-title">How it plays</h2>
-        <p>80 puzzles across eight chapters.</p>
+        <p>100 puzzles across ten chapters.</p>
       </div>
       <figure class="teaser">
         <video id="gameplay-video" controls playsinline preload="none" width="540" height="960"
-               poster="./assets/gameplay-poster-en.jpg" aria-label="Shiverglass gameplay in English">
+               poster="./assets/menu.jpg" aria-label="Shiverglass gameplay in English">
           <source src="./assets/shiverglass-gameplay-en.mp4" type="video/mp4">
         </video>
         <figcaption>
           <h3>See the glass break</h3>
-          <p>Watch a strike split two crystals on the first board, then see how paired portals carry a crack across a later level.</p>
-          <a href="./assets/shiverglass-gameplay-en.mp4">Open gameplay video</a>
+          <p>Watch the lumberjack strike from above, split four crystals into separate shards, celebrate a perfect solution and solve a portal puzzle.</p>
+          <div class="video-links"><a href="./assets/shiverglass-gameplay-en.mp4">Open gameplay video</a><a href="./assets/shiverglass-teaser-en.mp4">Watch the short teaser</a></div>
         </figcaption>
       </figure>
+      <div class="feature-strip">
+        <article class="feature character-feature">
+          <img src="./assets/mascot.png" width="239" height="306" alt="" loading="lazy" decoding="async">
+          <div><h3>Meet the icebreaker</h3><p>Follow your cartoon lumberjack through ten chapters of glowing glass, crystals and new mechanics.</p></div>
+        </article>
+        <article class="feature attempts-feature">
+          <div class="hammer-row" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span><span>◇</span><span>◇</span></div>
+          <h3>Five shared hammers</h3><p>Learn a chapter’s new mechanic on its free first level. On later levels, failed attempts cost one hammer; one regenerates every 30 minutes.</p>
+        </article>
+      </div>
       <div class="play-gallery">
         <figure class="play-card">
           <a class="play-frame" href="./assets/board-plan.jpg" aria-label="View full screenshot: Pick a strike point">
-            <img src="./assets/board-plan.jpg" width="540" height="480" alt="Two crystals sit on either side of a highlighted strike point." loading="lazy" decoding="async">
+            <img src="./assets/board-plan.jpg" width="540" height="960" alt="Four crystals and the strike points on level 2." loading="lazy" decoding="async">
             
           </a>
           <figcaption><h3>Pick a strike point</h3><p>Look for a line that can split the crystals apart.</p></figcaption>
         </figure>
         <figure class="play-card">
           <a class="play-frame" href="./assets/board-split.jpg" aria-label="View full screenshot: Split the glass">
-            <img src="./assets/board-split.jpg" width="540" height="480" alt="Two separate glass shards each hold a single crystal." loading="lazy" decoding="async">
+            <img src="./assets/board-split.jpg" width="540" height="960" alt="Each of the four separated shards holds a single crystal." loading="lazy" decoding="async">
             
           </a>
           <figcaption><h3>Split the glass</h3><p>Follow the crack and aim for one crystal in every shard.</p></figcaption>
         </figure>
         <figure class="play-card">
           <a class="play-frame" href="./assets/board-portal.jpg" aria-label="View full screenshot: Send a crack through a portal">
-            <img src="./assets/board-portal.jpg" width="540" height="480" alt="Portals mark the edges of a glass board with several crystals." loading="lazy" decoding="async">
+            <img src="./assets/board-portal.jpg" width="540" height="960" alt="Portals mark the edges of a glass board with several crystals." loading="lazy" decoding="async">
             
           </a>
           <figcaption><h3>Send a crack through a portal</h3><p>Later chapters introduce portals and other ways to change a crack’s path.</p></figcaption>
         </figure>
       </div>
+
+      <section class="rules" id="rules" aria-labelledby="rules-title">
+        <h2 id="rules-title">Game rules</h2>
+        <div class="rules-grid">
+          <article class="rule-card"><h3>Separate the Crystals</h3><p>Leave one crystal in each shard. Red marks an empty shard.</p></article>
+          <article class="rule-card"><h3>Follow the Crack</h3><p>The crack takes the available line with the smallest turn. It turns clockwise when angles are equal. An amber arrow allows travel one way. The crack stops at an already broken line.</p></article>
+          <article class="rule-card"><h3>Strikes and Stars</h3><p>Solve the level within its strike limit. Using the minimum number earns 3 stars; extra strikes may reduce the rating. You can undo up to two strikes per round. Running out of strikes without winning or breaking a fragile crystal loses the round.</p></article>
+          <article class="rule-card"><h3>Attempts</h3><p>You have 5 hammers shared across the game. Losing or giving up after the first strike costs one hammer. Winning, leaving without a strike, resuming a saved round and replaying completed levels are free. The first level of every chapter is also free.</p></article>
+          <article class="rule-card"><h3>Restoring attempts</h3><p>One hammer regenerates every 30 minutes, even when the app is closed. At zero hammers you can wait or play free levels. If ads are available, voluntarily watching one restores a hammer.</p></article>
+          <article class="rule-card"><h3>Unlock Chapters</h3><p>Complete 10 levels to unlock the next chapter. Each chapter introduces a new rule and then combines it with earlier ones.</p></article>
+          <article class="rule-card"><h3>Earn a Hint</h3><p>Tap the light bulb to narrow the strike choices for free. Collect all 30 stars in a chapter to earn an exact hint for the next chapter, if there is one. Tap again to use the reward. If ads are available, voluntarily watching one can also reveal an exact hint.</p></article>
+        </div>
+        <h3 class="mechanics-title">Ten chapter mechanics</h3>
+        <div class="mechanics-list">
+          <details><summary><span class="chapter-number">01</span> Break the Glass</summary><p>Strike the edge to send a crack along the lines. Leave exactly one crystal in every shard, with no empty shards. The crack takes the available line with the smallest turn. When angles are equal, it turns clockwise.</p></details>
+          <details><summary><span class="chapter-number">02</span> Junction</summary><p>The yellow diamond splits the crack along every outgoing line except the one it came from. One strike can split the glass into several pieces.</p></details>
+          <details><summary><span class="chapter-number">03</span> Metal</summary><p>The grey plate stops the crack. If metal blocks your path, strike from the other side to finish the cut.</p></details>
+          <details><summary><span class="chapter-number">04</span> Fragile Crystal</summary><p>If a crack reaches the red crystal, it shatters and the attempt ends. Choose strike points that keep the crack away from it.</p></details>
+          <details><summary><span class="chapter-number">05</span> One-Way Line</summary><p>An arrow permits travel one way. It does not choose the path at a junction. If straight ahead is blocked, the crack makes the smallest turn, breaking ties clockwise. When moving up, a clockwise turn goes right.</p></details>
+          <details><summary><span class="chapter-number">06</span> Portals</summary><p>The crack enters one ring and leaves its partner in the same direction. The glass between the rings stays intact.</p></details>
+          <details><summary><span class="chapter-number">07</span> Spinner</summary><p>At a green arrow ring, the crack always turns clockwise. If there is no clockwise path, the crack stops.</p></details>
+          <details><summary><span class="chapter-number">08</span> Reinforced Line</summary><p>A thick steel line withstands the first crack, which weakens it and stops. A second crack breaks through. Aim two strikes at the same reinforced line to cut it.</p></details>
+          <details><summary><span class="chapter-number">09</span> Gates</summary><p>Guide a crack to the round switch. The gate with the same number opens for the next strike. A closed gate sends the crack another way or stops it.</p></details>
+          <details><summary><span class="chapter-number">10</span> Resonance</summary><p>When a crack reaches the diamond, a second crack starts at the ring with the same letter. The arrow shows its direction. The first crack keeps going. Each link fires once per strike.</p></details>
+        </div>
+      </section>
     </section>
   </main>
   <footer class="site-footer">

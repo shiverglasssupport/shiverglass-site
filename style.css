@@ -283,3 +283,94 @@ header nav { align-items: center; flex-wrap: wrap; }
   header nav { gap: .6rem .85rem; }
   .language-options { position: static; margin-top: .4rem; }
 }
+
+/* Current SHIVERGLASS visual identity: wide wordmark, dark glass and cyan ice. */
+@font-face { font-family: Manrope; src: url("assets/Manrope.ttf") format("truetype"); font-style: normal; font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Shiver Wordmark"; src: url("assets/ZalandoSansExpanded.ttf") format("truetype"); font-style: normal; font-weight: 100 900; font-display: swap; }
+body { font-family: Manrope, system-ui, sans-serif; }
+.home {
+  background: radial-gradient(ellipse at 76% 16%, #18364e 0, transparent 38rem),
+    radial-gradient(ellipse at 19% 42%, #22223e 0, transparent 33rem), #0b1021;
+}
+.site-header, .site-footer, .hero, .how { width: min(100% - 3rem, 76rem); }
+.hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); padding-block: clamp(2.6rem, 5vw, 5rem); }
+.hero-copy { min-width: 0; }
+.hero h1 { font-family: "Shiver Wordmark", Manrope, sans-serif; font-weight: 720; font-size: clamp(1.8rem, 3.65vw, 3.75rem); letter-spacing: -.055em; white-space: nowrap; line-height: 1.1; }
+.hero h1 span { background: linear-gradient(135deg,#f2fcff,#8ce9fc); background-clip:text; -webkit-text-fill-color:transparent; }
+.platform { color: #81c5dd; }
+.tagline { font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; margin-top: 1.15rem; }
+.intro { font-size: 1.05rem; max-width: 44ch; }
+.game-facts { display: flex; flex-wrap: wrap; gap: .55rem; padding: 0; margin: 1.5rem 0 .8rem; list-style: none; }
+.game-facts li { border: 1px solid #32576d; border-radius: 999px; background: #112735; color: #bdebf4; font-size: .79rem; font-weight: 700; padding: .33rem .8rem; }
+.hero-link { border-radius: .85rem; padding: .82rem 1.25rem; background: #43c9dc; border-color: #9ee9f3; color: #082234; box-shadow: 0 5px 22px #43c9dc24; }
+.hero-link:hover { background: #8ee9f4; }
+.gameplay { width: 100%; max-width: 32rem; }
+.gameplay::before,.gameplay::after { display:none; }
+.screen-stack { position: relative; display: grid; grid-template-columns: 56% 44%; align-items:center; isolation: isolate; padding: 0 .85rem 0 0; }
+.screen-stack::before { content:""; position:absolute; z-index:-1; inset: 7% -2% 15% 5%; border-radius: 50%; background:radial-gradient(ellipse,#62c9e92b,transparent 66%); filter: blur(14px); }
+.screen-stack img { width:100%; height:auto; aspect-ratio:9/16; object-fit:contain; border:1px solid #5f92aa; border-radius:1.35rem; box-shadow:0 1.5rem 3rem #020711bb; background:#0b1425; }
+.screen-stack .main-screen { position:relative; z-index:2; transform: translateX(3%); }
+.screen-stack .secondary-screen { transform: translate(-2%,8%); opacity:.96; }
+.gameplay figcaption { margin-top: 1.7rem; }
+.how h2 { font-family: "Shiver Wordmark", Manrope,sans-serif; font-size:clamp(1.8rem,4vw,3.25rem); letter-spacing:-.045em; }
+.teaser { grid-template-columns:minmax(0,18rem) minmax(0,1fr); background:radial-gradient(ellipse at 14% 20%,#1d3e53,transparent 68%),#101a2f; border-color:#33546a; gap:clamp(1.5rem,5vw,4rem); }
+.teaser video { outline:1px solid #4e7b90; box-shadow: 0 .9rem 2rem #0006; }
+.feature-strip { display:grid; grid-template-columns:1fr 1fr; gap:1.15rem; margin-bottom:2rem; }
+.feature { border: 1px solid #31576d; border-radius:1.15rem; background:linear-gradient(145deg,#162941,#101827); padding:1.5rem; }
+.feature h3 { margin:0 0 .55rem; color:#bdf2fa; font-size:1.2rem; line-height:1.25; }
+.feature p { margin:0; color:var(--muted); font-size:.95rem; }
+.character-feature { display:flex; align-items:center; gap:1.1rem; }
+.character-feature img { width: clamp(72px, 11vw, 120px); height:auto; align-self:center; }
+.hammer-row { display:flex; gap:.45rem; color:#6fddf0; font-size:1.15rem; margin:0 0 .5rem; }
+.hammer-row span:nth-last-child(-n+2) { color:#648198; }
+.play-gallery { gap:1.25rem; }
+.play-frame { aspect-ratio:9/16; background:#0d172a; }
+.play-frame img { object-fit:contain; object-position:center; }
+.play-card { background:linear-gradient(150deg,#192941,#111b2d); border-color:#35536a; }
+.site-header .brand { font-weight:800; color:#edf9ff; letter-spacing:.02em; }
+@media(max-width:760px) {
+  .hero { grid-template-columns:1fr; gap:2.3rem; }
+  .hero h1 { font-size:clamp(1.8rem,7.35vw,4rem); }
+  .gameplay { width:min(100%,29rem); }
+  .screen-stack { padding:0 .7rem 0 0; }
+  .feature-strip { grid-template-columns:1fr; }
+  .play-gallery { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:620px) {
+  .teaser { grid-template-columns: minmax(0, 22rem); }
+  .teaser figcaption { text-align:left; }
+}
+@media(max-width:520px) {
+  .site-header,.site-footer,.hero,.how { width:calc(100% - 2rem); }
+  .site-header { gap:.6rem; }
+  .hero h1 { font-size:clamp(1.47rem,7.3vw,3rem); }
+  .play-gallery { grid-template-columns:1fr; }
+  .play-frame { max-height:32rem; }
+  .character-feature img { width:96px; }
+  .feature { padding:1.15rem; }
+}
+@media(prefers-reduced-motion:reduce) { * { scroll-behavior:auto !important; } }
+.hammer-row { gap:.3rem; }
+.hammer-row span { display:block; width:1.85rem; height:2.15rem; background: url("assets/hammer.svg") center / contain no-repeat; font-size:0; }
+.hammer-row span:nth-last-child(-n+2) { opacity:.25; filter:grayscale(.65); }
+.video-links { display:flex; flex-wrap:wrap; gap:.65rem 1.15rem; align-items:center; }
+.video-links a { color:#b3eefa; text-underline-offset:.2em; }
+.video-links a + a { color:var(--muted); }
+
+/* Detailed rules and support, matched to the current game UI. */
+.rules { margin-top: clamp(2.75rem,6vw,5rem); padding-top: clamp(2rem,4vw,3rem); border-top:1px solid var(--edge); scroll-margin-top:1rem; }
+.rules h2 { margin:0 0 1.5rem; }
+.rules-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.rule-card { padding:1.3rem 1.4rem; border:1px solid #35536a; border-radius:1rem; background:linear-gradient(145deg,#172941,#111c2e); min-width:0; }
+.rule-card h3 { color:var(--ice); margin:0 0 .5rem; line-height:1.3; font-size:1.15rem; overflow-wrap:anywhere; }
+.rule-card p { color:var(--muted); margin:0; }
+.mechanics-title { color:#e8f1fa; font-size:clamp(1.3rem,3vw,1.8rem); margin:2rem 0 1rem; }
+.mechanics-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem; align-items:start; }
+.mechanics-list details,.support-faq details { border:1px solid #35536a; border-radius:.8rem; background:#142139; padding:0; overflow:hidden; }
+.mechanics-list details + details { margin:0; }
+.mechanics-list summary,.support-faq summary { cursor:pointer; padding:.9rem 1rem; color:#e5f4fa; font-weight:700; overflow-wrap:anywhere; }
+.mechanics-list summary:focus-visible,.support-faq summary:focus-visible { outline:2px solid var(--ice); outline-offset:-3px; }
+.chapter-number { color:#6edff0; font-size:.8rem; margin-right:.4rem; font-variant-numeric:tabular-nums; }
+.mechanics-list details p,.support-faq details p { margin:0; padding:0 1rem 1rem; color:var(--muted); }
+.support-faq details { margin:.65rem 0; }
+@media(max-width:620px) { .rules-grid,.mechanics-list { grid-template-columns:1fr; } }
